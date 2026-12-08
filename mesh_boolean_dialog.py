@@ -21,8 +21,8 @@
 import os
 import logging
 import platform
-from salome.kernel import salome
-from salome.kernel.salome_utils import verbose, logger, positionVerbosityOfLogger
+import salome
+from salome_utils import verbose, logger, positionVerbosityOfLogger
 from salome.smesh import smeshBuilder
 import SalomePyQt
 from meshbooleanplugin.MyPlugDialog_ui import Ui_MyPlugDialog

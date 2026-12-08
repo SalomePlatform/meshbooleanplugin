@@ -7,7 +7,7 @@ and gives directly the .med file to the GUI
 
 import tempfile
 from enum import Enum
-from salome.kernel import salome
+import salome
 from salome.smesh import smeshBuilder
 from meshbooleanplugin.mesh_boolean_utils import meshIOConvert
 from meshbooleanplugin.vtk import exec_vtk
