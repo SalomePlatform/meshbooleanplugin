@@ -34,7 +34,7 @@ class TestMesh(unittest.TestCase):
   test_counter = 0
   def setUp(self):
     # stuff done before launching test: create input meshes
-    from salome.kernel import salome
+    import salome
     salome.salome_init()
     from salome.geom import geomBuilder
     from salome.smesh import smeshBuilder
